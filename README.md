@@ -20,7 +20,7 @@ Yea so I'm just really lazy and rather would do this than utilise a perfboard so
 
 # Components needed
  - 330 to 1k ohmn resistor (100 pack) - £1.03
- - Resistors - £10.76 to £18
+ - FSR406/similar - £10.76 to £18
  - 9 pin header pin rows (10 pack) - £0.85
  - PCB (5 pack) - £7.68
  - Total cost - £20.32 to £27.56
