@@ -17,3 +17,6 @@ Yea so I'm just really lazy and rather would do this than utilise a perfboard so
  - Plug and play firmware when utilising Teejusb's Firmware (https://github.com/teejusb/fsr)
  - Flexible Mounting if you solder the pins directly and if you remove the top header pins!
  - uh...that's...that's it.
+
+# Assembling circuit
+Solder your 4 preferred resistors (I used 330 ohm resistors) to the through hole components marked R1, R6, R7 and R8.
