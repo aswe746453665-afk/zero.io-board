@@ -18,5 +18,25 @@ Yea so I'm just really lazy and rather would do this than utilise a perfboard so
  - Flexible Mounting if you solder the pins directly and if you remove the top header pins!
  - uh...that's...that's it.
 
+# Components needed
+ - 330 to 1k ohmn resistor (100 pack) - £1.03
+ - Resistors - £10.76 to £18
+ - 9 pin header pin rows (10 pack) - £0.85
+ - PCB (5 pack) - £7.68
+ - Total cost - £20.32 to £27.56
+
 # Assembling circuit
 Solder your 4 preferred resistors (I used 330 ohm resistors) to the through hole components marked R1, R6, R7 and R8.
+![ZERO.IO PCB 3D Model](images/Guide-image-1.png)
+
+Then solder your wires or connectors to the PCB pins R2, R3, R4 and R5 (may require jumper wires)
+![ZERO.IO PCB 3D Model](images/Guide-image-1.png)
+
+# Firmware
+Please check out teejusb's firmware guide.
+
+https://github.com/teejusb/fsr
+
+Credits - teejusb for firmware. Stamina Nation discord server for help with schematics. SMX Ireland for help with schematics.
+Stamina Nation - https://discord.gg/eEAuf9BWt4
+SMX Ireland - https://discord.gg/mPxJybVJSd
