@@ -23,6 +23,7 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
    ## Commercial Pre-Built Pads (Rhythm technologies, LTek, XGaes, etc)
    Commercial manufacturing or sale of pre-built, assembled dance pads or finished commercial products using this PCB design is **not permitted at this time**
 
+Commercial manufacturing or sale of pre-built, assembled dance pads or finished commercial products using this PCB design is not permitted at this time without explicit written permission from the copyright holder (contact via GitHub, email (dar2343@outlook.com) or Discord (aswd453546_95677)).
 
    What counts a pre-built pad are
    - A finished unit where the base/frame of the pad is already built.
