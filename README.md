@@ -5,7 +5,7 @@ The compact, minimalist, 2 layer PCB designed for ITG/DDR rhythm games with 4 FS
 # LICENSING
 CC BY-NC SA 4.0 + free for DIY Kits
 https://creativecommons.org/licenses/by-nc-sa/4.0/
-<br/> Free for non commercial uses and DIY kits. See LICENSE.MD for more details.
+<br/> Free for non commercial uses and DIY kits. See LICENSE.md for more details.
 
 # Why I made this board?
 Yea so I'm just really lazy and rather would do this than utilise a perfboard so...
