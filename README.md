@@ -3,9 +3,9 @@ The compact, minimalist, 2 layer PCB designed for ITG/DDR rhythm games with 4 FS
 ![ZERO.IO PCB 3D Model](images/3D-Model.png)
 
 # LICENSING
-CC BY-NC SA 4.0 + free for DIY Kits
-https://creativecommons.org/licenses/by-nc-sa/4.0/
-<br/> Free for non commercial uses and DIY kits. See LICENSE.md for more details.
+HARDWARE DESIGN - Licensed under the **ZERO.IO Hardware License** (based on [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Free for personal/educational use, commercial DIY kits, and small-scale commission builders (up to 50 pre-built pads per 6 months). Large-scale commercial pre-built pads are not permitted at this time. See [LICENSE.md](LICENSE.md) for full details.
+
+**Firmware:** Firmware is **not** included in this repository. This board is designed to run [teejusb's FSR firmware](https://github.com/teejusb/fsr), which is owned by teejusb and licensed separately under the **GNU General Public License v3.0 (GPLv3)**.
 
 # Why I made this board?
 Yea so I'm just really lazy and rather would do this than utilise a perfboard so...
