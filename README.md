@@ -23,7 +23,7 @@ Yea so I'm just really lazy and rather would do this than utilise a perfboard so
  - FSR406/similar - £10.76 to £18
  - 9 pin header pin rows (10 pack) - £0.85
  - PCB (5 pack) - £7.68
- - Total cost - £20.32 to £27.56
+ - Waveshare RP2040-ZERO - £8.99
 
 # Assembling circuit
 Solder your 4 preferred resistors (I used 330 ohm resistors) to the through hole components marked R1, R6, R7 and R8.
